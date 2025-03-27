@@ -39,7 +39,7 @@ Cosine similarity measures how similar two vectors are by calculating the cosine
 ```math
 Cosine Similarity = \frac{A \cdot B}{||A|| \, ||B||} = \frac{\sum_{i=1}^n A_i B_i}{\sqrt{\sum_{i=1}^n A_i^2} \sqrt{\sum_{i=1}^n B_i^2}}
 ```
-
+![similarity](https://github.com/slongia/sentiment-analysis/blob/main/img/cosinesimilarity.png)
 Where:
 - A and B are vectors
 - A · B is the dot product of vectors A and B
